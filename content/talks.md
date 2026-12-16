@@ -5,6 +5,12 @@ draft: false
 layout: "talks"
 ---
 
+**OTel Me About It: Latest Updates in WASI OTel**
+
+{{< youtube KKuwJ1Z-BH4 >}}
+
+- WasmCon Europe 2026 (Amsterdam, Netherlands)
+
 **Truly Portable Code: Serverless Wasm in a Distributed World**
 
 - Texas Linux Festival 2025 (Austin, USA) [Given as a workshop]
