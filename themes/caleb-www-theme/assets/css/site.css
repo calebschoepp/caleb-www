@@ -27,6 +27,10 @@ summary a:hover {
   @apply underline;
 }
 
+.math-display {
+  @apply my-4;
+}
+
 article p {
   @apply text-lg;
   @apply my-4;
