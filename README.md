@@ -4,16 +4,25 @@
 
 My personal website which is hosted [here](https://calebschoepp.com).
 
-## Building
+## Local development
 
-To run the website locally just run the command `npm run start`
+Install [just](https://just.systems/), Hugo 0.148.1, and Node.js 20 to match Netlify.
+
+```bash
+just setup
+just dev
+```
+
+Run `just` to list all commands. Use `just build` for a production build or `just preview` to serve it at http://localhost:8080 (requires Python 3).
 
 ## Writing a new post
 
 ```bash
 git checkout -b caleb/my-new-post
-hugo new blog/my-blog-post-name.md
+just new-post my-blog-post-name
 ```
+
+This creates a draft in `content/blog/<current year>/`. The development server includes them.
 
 ## Syndicated posts
 
