@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="384" viewBox="0 95 1056 452.571429" role="img" aria-labelledby="title desc">
+<title id="title">Where does practice pay off most?</title>
+<desc id="desc">With diminishing marginal returns, the same extra effort yields a larger payoff increase when practicing a weakness. With increasing marginal returns, the same extra effort yields a larger payoff increase when practicing a strength.</desc>
+<rect y="95.00" width="100%" height="452.571429" fill="#ffffff"/>
+<g transform="translate(0 0)">
+<text x="32" y="127.00" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#516477">Payoff ↑</text>
+<path d="M66 145.00 V452.57 H486" fill="none" stroke="#516477" stroke-width="1"/>
+<path d="M108 384.54 H192 V290.29 Z" fill="#00776c" fill-opacity="0.14"/>
+<path d="M108 384.54 L192 384.54" stroke="#00776c" stroke-width="2"/>
+<path d="M192 384.54 L192 290.29" stroke="#00776c" stroke-width="3"/>
+<path d="M108 462.57 L192 462.57" stroke="#00776c" stroke-width="2"/>
+<path d="M108 458.57 L108 466.57" stroke="#00776c" stroke-width="2"/>
+<path d="M192 458.57 L192 466.57" stroke="#00776c" stroke-width="2"/>
+<text x="150.0" y="489.57" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#00776c">Weakness</text>
+<path d="M108 384.54 V452.57" stroke="#00776c" stroke-dasharray="4.00 5" opacity="0.50"/>
+<path d="M192 290.29 V452.57" stroke="#00776c" stroke-dasharray="4.00 5" opacity="0.50"/>
+<path d="M360 198.45 H444 V177.42 Z" fill="#b1441e" fill-opacity="0.14"/>
+<path d="M360 198.45 L444 198.45" stroke="#b1441e" stroke-width="2"/>
+<path d="M444 198.45 L444 177.42" stroke="#b1441e" stroke-width="3"/>
+<path d="M360 462.57 L444 462.57" stroke="#b1441e" stroke-width="2"/>
+<path d="M360 458.57 L360 466.57" stroke="#b1441e" stroke-width="2"/>
+<path d="M444 458.57 L444 466.57" stroke="#b1441e" stroke-width="2"/>
+<text x="402.0" y="489.57" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#b1441e">Strength</text>
+<path d="M360 198.45 V452.57" stroke="#b1441e" stroke-dasharray="4.00 5" opacity="0.50"/>
+<path d="M444 177.42 V452.57" stroke="#b1441e" stroke-dasharray="4.00 5" opacity="0.50"/>
+<path d="M66.0 452.57 L70.2 444.98 L74.4 437.58 L78.6 430.34 L82.8 423.30 L87.0 416.43 L91.2 409.73 L95.4 403.20 L99.6 396.82 L103.8 390.61 L108.0 384.54 L112.2 378.63 L116.4 372.86 L120.6 367.23 L124.8 361.74 L129.0 356.39 L133.2 351.17 L137.4 346.09 L141.6 341.11 L145.8 336.27 L150.0 331.55 L154.2 326.94 L158.4 322.45 L162.6 318.08 L166.8 313.80 L171.0 309.63 L175.2 305.56 L179.4 301.60 L183.6 297.74 L187.8 293.97 L192.0 290.29 L196.2 286.70 L200.4 283.20 L204.6 279.79 L208.8 276.45 L213.0 273.22 L217.2 270.04 L221.4 266.96 L225.6 263.96 L229.8 261.02 L234.0 258.15 L238.2 255.36 L242.4 252.63 L246.6 249.97 L250.8 247.38 L255.0 244.85 L259.2 242.39 L263.4 239.99 L267.6 237.64 L271.8 235.36 L276.0 233.12 L280.2 230.94 L284.4 228.82 L288.6 226.76 L292.8 224.74 L297.0 222.76 L301.2 220.85 L305.4 218.97 L309.6 217.15 L313.8 215.37 L318.0 213.63 L322.2 211.93 L326.4 210.29 L330.6 208.67 L334.8 207.09 L339.0 205.56 L343.2 204.06 L347.4 202.61 L351.6 201.19 L355.8 199.81 L360.0 198.45 L364.2 197.13 L368.4 195.83 L372.6 194.58 L376.8 193.36 L381.0 192.17 L385.2 191.01 L389.4 189.87 L393.6 188.76 L397.8 187.67 L402.0 186.62 L406.2 185.60 L410.4 184.59 L414.6 183.61 L418.8 182.66 L423.0 181.73 L427.2 180.83 L431.4 179.95 L435.6 179.07 L439.8 178.24 L444.0 177.42 L448.2 176.62 L452.4 175.84 L456.6 175.07 L460.8 174.33 L465.0 173.61 L469.2 172.90 L473.4 172.22 L477.6 171.54 L481.8 170.88 L486.0 170.24" fill="none" stroke="#192e42" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="108" cy="384.54" r="5.5" fill="#00776c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="192" cy="290.29" r="5.5" fill="#00776c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="360" cy="198.45" r="5.5" fill="#b1441e" stroke="#ffffff" stroke-width="2"/>
+<circle cx="444" cy="177.42" r="5.5" fill="#b1441e" stroke="#ffffff" stroke-width="2"/>
+<text x="276" y="525.57" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#516477">Effort →</text>
+</g>
+<g transform="translate(528 0)">
+<text x="32" y="127.00" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#516477">Payoff ↑</text>
+<path d="M66 145.00 V452.57 H486" fill="none" stroke="#516477" stroke-width="1"/>
+<path d="M108 445.40 H192 V424.37 Z" fill="#00776c" fill-opacity="0.14"/>
+<path d="M108 445.40 L192 445.40" stroke="#00776c" stroke-width="2"/>
+<path d="M192 445.40 L192 424.37" stroke="#00776c" stroke-width="3"/>
+<path d="M108 462.57 L192 462.57" stroke="#00776c" stroke-width="2"/>
+<path d="M108 458.57 L108 466.57" stroke="#00776c" stroke-width="2"/>
+<path d="M192 458.57 L192 466.57" stroke="#00776c" stroke-width="2"/>
+<text x="150.0" y="489.57" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#00776c">Weakness</text>
+<path d="M108 445.40 V452.57" stroke="#00776c" stroke-dasharray="4.00 5" opacity="0.50"/>
+<path d="M192 424.37 V452.57" stroke="#00776c" stroke-dasharray="4.00 5" opacity="0.50"/>
+<path d="M360 332.54 H444 V238.28 Z" fill="#b1441e" fill-opacity="0.14"/>
+<path d="M360 332.53 L444 332.53" stroke="#b1441e" stroke-width="2"/>
+<path d="M444 332.53 L444 238.28" stroke="#b1441e" stroke-width="3"/>
+<path d="M360 462.57 L444 462.57" stroke="#b1441e" stroke-width="2"/>
+<path d="M360 458.57 L360 466.57" stroke="#b1441e" stroke-width="2"/>
+<path d="M444 458.57 L444 466.57" stroke="#b1441e" stroke-width="2"/>
+<text x="402.0" y="489.57" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#b1441e">Strength</text>
+<path d="M360 332.54 V452.57" stroke="#b1441e" stroke-dasharray="4.00 5" opacity="0.50"/>
+<path d="M444 238.28 V452.57" stroke="#b1441e" stroke-dasharray="4.00 5" opacity="0.50"/>
+<path d="M66.0 452.57 L70.2 451.94 L74.4 451.27 L78.6 450.61 L82.8 449.91 L87.0 449.21 L91.2 448.48 L95.4 447.75 L99.6 446.97 L103.8 446.20 L108.0 445.40 L112.2 444.57 L116.4 443.74 L120.6 442.88 L124.8 441.99 L129.0 441.08 L133.2 440.16 L137.4 439.20 L141.6 438.23 L145.8 437.22 L150.0 436.20 L154.2 435.14 L158.4 434.06 L162.6 432.95 L166.8 431.82 L171.0 430.65 L175.2 429.45 L179.4 428.23 L183.6 426.98 L187.8 425.69 L192.0 424.37 L196.2 423.02 L200.4 421.63 L204.6 420.22 L208.8 418.75 L213.0 417.25 L217.2 415.72 L221.4 414.15 L225.6 412.54 L229.8 410.88 L234.0 409.19 L238.2 407.46 L242.4 405.67 L246.6 403.85 L250.8 401.97 L255.0 400.05 L259.2 398.08 L263.4 396.06 L267.6 394.00 L271.8 391.87 L276.0 389.70 L280.2 387.47 L284.4 385.19 L288.6 382.84 L292.8 380.42 L297.0 377.97 L301.2 375.44 L305.4 372.84 L309.6 370.19 L313.8 367.46 L318.0 364.66 L322.2 361.81 L326.4 358.87 L330.6 355.85 L334.8 352.77 L339.0 349.60 L343.2 346.36 L347.4 343.03 L351.6 339.62 L355.8 336.12 L360.0 332.54 L364.2 328.86 L368.4 325.09 L372.6 321.22 L376.8 317.25 L381.0 313.19 L385.2 309.02 L389.4 304.75 L393.6 300.37 L397.8 295.87 L402.0 291.26 L406.2 286.54 L410.4 281.70 L414.6 276.73 L418.8 271.65 L423.0 266.43 L427.2 261.07 L431.4 255.59 L435.6 249.97 L439.8 244.20 L444.0 238.28 L448.2 232.22 L452.4 226.00 L456.6 219.63 L460.8 213.08 L465.0 206.39 L469.2 199.51 L473.4 192.47 L477.6 185.25 L481.8 177.85 L486.0 170.24" fill="none" stroke="#192e42" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="108" cy="445.40" r="5.5" fill="#00776c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="192" cy="424.37" r="5.5" fill="#00776c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="360" cy="332.54" r="5.5" fill="#b1441e" stroke="#ffffff" stroke-width="2"/>
+<circle cx="444" cy="238.28" r="5.5" fill="#b1441e" stroke="#ffffff" stroke-width="2"/>
+<text x="276" y="525.57" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#516477">Effort →</text>
+</g>
+</svg>
