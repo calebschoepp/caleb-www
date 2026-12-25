@@ -1,0 +1,23 @@
+<article class="note mb-6">
+  <div class="text-gray-600">
+    <a class="note-permalink" href="{{ .RelPermalink }}">
+      {{ if .Params.source }}Link{{ else }}Observation{{ end }} &middot;
+      <time datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">{{ .Date.Format "January 2, 2006" }}</time>
+    </a>
+    {{ with .Params.source }}
+      &middot;
+      <a href="{{ . }}">
+        {{ (urls.Parse .).Hostname }}&nbsp;<svg
+          class="inline-block align-baseline" width="0.75em" height="0.75em"
+          viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="External link">
+          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/>
+        </svg>
+      </a>
+    {{ end }}
+  </div>
+  {{ with .Title }}
+    <h2 class="note-title">{{ . }}</h2>
+  {{ end }}
+  <div class="text-lg">{{ .Content }}</div>
+</article>

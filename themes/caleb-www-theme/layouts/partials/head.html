@@ -2,7 +2,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 {{ partial "seo_schema" . }}
 <title>
-  {{ block "title" . }} {{- .Title }} - {{ .Site.Title -}} {{ end }}
+  {{ block "title" . }} {{- .Title | default (printf "Notes · %s" (.Date.Format "January 2, 2006")) }} - {{ .Site.Title -}} {{ end }}
 </title>
 
 <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">

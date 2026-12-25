@@ -18,11 +18,18 @@ Run `just` to list all commands. Use `just build` for a production build or `jus
 ## Writing a new post
 
 ```bash
-git checkout -b caleb/my-new-post
-just new-post my-blog-post-name
+git checkout -b caleb/my-blog-post-name
+just post my-blog-post-name
 ```
 
-This creates a draft in `content/blog/<current year>/`. The development server includes them.
+This creates a draft in `content/blog/<current year>/` and opens it in VS Code using the `code` CLI. Run `just dev` to preview drafts.
+
+## Writing a note
+
+```bash
+just observation                         # Observation
+just link 'https://example.com/article'  # Link with an external source
+```
 
 ## Syndicated posts
 

@@ -1,6 +1,6 @@
 <header class="max-w-screen-md mx-auto text-center">
   {{ if or (eq .RelPermalink "/") (eq .RelPermalink "/about/") (eq .RelPermalink
-  "/projects/") (eq .RelPermalink "/blog/") (eq .RelPermalink "/talks/") }}
+  "/projects/") (eq .RelPermalink "/blog/") (eq .RelPermalink "/talks/") (eq .RelPermalink "/notes/") }}
   <h1>
     <a class="text-4xl sm:text-6xl hover:text-gray-600" href="/"
       >Caleb Schoepp</a
@@ -45,6 +45,10 @@
         >BLOG</a
       >
       <span class="mr-2 ml-2 inline-block">&middot;</span>
+      {{ with .Site.GetPage "/notes" }}
+      <a class="hover:underline" href="{{ .RelPermalink }}">NOTES</a>
+      <span class="mr-2 ml-2 inline-block">&middot;</span>
+      {{ end }}
       <a
         class="hover:underline"
         class="inline-block"

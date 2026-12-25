@@ -1,0 +1,5 @@
+{{ define "main" }}
+{{ range .RegularPages.ByDate.Reverse }}
+  {{ partial "note.html" . }}
+{{ end }}
+{{ end }}

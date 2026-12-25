@@ -151,3 +151,36 @@ div.begin-task-list + ul {
   list-style: none;
   margin-left: -1em;
 }
+
+.note + .note {
+  @apply border-t border-gray-300 pt-6;
+}
+
+main .note .note-permalink {
+  color: inherit;
+  text-decoration: none;
+}
+
+.note .note-permalink:hover {
+  text-decoration: underline;
+}
+
+.note .note-title {
+  @apply text-2xl font-bold leading-snug mt-2;
+}
+
+.note p {
+  @apply my-2;
+}
+
+.note blockquote {
+  @apply mx-0 my-3;
+}
+
+.note blockquote p {
+  @apply block my-0;
+}
+
+.note blockquote p + p {
+  @apply mt-2;
+}
