@@ -2,7 +2,6 @@
 title: "2025 Race Season"
 date: 2025-12-28
 draft: false
-isFavorite: false
 categories: ["personal"]
 ---
 

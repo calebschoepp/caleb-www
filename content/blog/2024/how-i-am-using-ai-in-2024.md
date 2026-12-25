@@ -2,7 +2,6 @@
 title: "How I Am Using AI In 2024"
 date: 2024-10-30
 draft: true
-isFavorite: false
 categories: ["productivity"]
 ---
 

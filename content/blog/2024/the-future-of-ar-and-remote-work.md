@@ -2,7 +2,6 @@
 title: "The Future of AR and Remote Work"
 date: 2024-03-10
 draft: false
-isFavorite: false
 categories: ["productivity"]
 ---
 

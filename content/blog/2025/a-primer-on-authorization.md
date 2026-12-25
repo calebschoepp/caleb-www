@@ -2,7 +2,6 @@
 title: "A Primer on Authorization"
 date: 2025-11-19
 draft: false
-isFavorite: false
 categories: ["programming"]
 ---
 

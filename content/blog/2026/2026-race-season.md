@@ -2,7 +2,6 @@
 title: "2026 Race Season"
 date: 2026-12-01
 draft: true
-isFavorite: false
 categories: ["personal"]
 ---
 

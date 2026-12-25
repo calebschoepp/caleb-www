@@ -2,8 +2,7 @@
 title: "Where to Focus"
 date: 2026-12-25
 draft: false
-isFavorite: true
-categories: ["reflection"]
+categories: ["reflection", "favorite"]
 ---
 
 Some pursuits have diminishing marginal returns. For example with running you get most of the benefit from being able to run a 5k. Shaving thirty seconds off your 5k time has relatively less impact. You'd likely be better off pursuing some basic weightlifting or plyometrics instead. This is an example of the [Pareto principle](https://en.wikipedia.org/wiki/Pareto_principle).
