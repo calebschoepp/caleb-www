@@ -6,7 +6,7 @@ My personal website which is hosted [here](https://calebschoepp.com).
 
 ## Local development
 
-Install [just](https://just.systems/), Hugo 0.168.0, and Node.js 20 to match Netlify.
+Install [just](https://just.systems/), Hugo 0.168.0, and Node.js 24 to match Netlify.
 
 ```bash
 just setup

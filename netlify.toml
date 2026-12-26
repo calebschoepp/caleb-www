@@ -7,14 +7,14 @@ HUGO_VERSION = "0.168.0"
 HUGO_ENV = "production"
 HUGO_ENABLEGITINFO = "true"
 HUGO_GOATCOUNTER_CODE = "calebschoepp"
-NODE_VERSION = "20"
+NODE_VERSION = "24"
 
 [context.deploy-preview]
 command = "hugo --gc --minify -b $DEPLOY_PRIME_URL"
 
 [context.deploy-preview.environment]
 HUGO_VERSION = "0.168.0"
-NODE_VERSION = "20"
+NODE_VERSION = "24"
 
 [[redirects]]
   from = "/*"
