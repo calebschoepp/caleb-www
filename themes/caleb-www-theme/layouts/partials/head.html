@@ -43,5 +43,7 @@
   />
 {{ end }}
 {{ if hugo.IsProduction }}
-  {{ template "_internal/google_analytics.html" . }}
+  {{ with os.Getenv "HUGO_GOATCOUNTER_CODE" }}
+    <script data-goatcounter="https://{{ . }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  {{ end }}
 {{ end }}

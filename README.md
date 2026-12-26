@@ -15,6 +15,13 @@ just dev
 
 Run `just` to list all commands. Use `just build` for a production build or `just preview` to serve it at http://localhost:8080 (requires Python 3).
 
+## Analytics
+
+`netlify.toml` sets `HUGO_GOATCOUNTER_CODE` only for production.
+Local builds and deploy previews omit the tracking script by default.
+To verify a deployment, visit a post and check for its path in the
+[GoatCounter dashboard](https://calebschoepp.goatcounter.com/).
+
 ## Writing a new post
 
 ```bash

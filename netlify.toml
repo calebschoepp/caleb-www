@@ -6,6 +6,7 @@ command = "hugo --gc --minify"
 HUGO_VERSION = "0.168.0"
 HUGO_ENV = "production"
 HUGO_ENABLEGITINFO = "true"
+HUGO_GOATCOUNTER_CODE = "calebschoepp"
 NODE_VERSION = "20"
 
 [context.deploy-preview]
