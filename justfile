@@ -6,9 +6,9 @@ default:
 setup:
     npm ci
 
-# Start the development server with drafts
+# Start the development server with drafts and future posts
 dev:
-    hugo server -D
+    hugo server -D -F
 
 # Build the production site
 build:

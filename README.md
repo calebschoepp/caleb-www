@@ -29,7 +29,7 @@ git checkout -b caleb/my-blog-post-name
 just post my-blog-post-name
 ```
 
-This creates a draft in `content/blog/<current year>/` and opens it in VS Code using the `code` CLI. Run `just dev` to preview drafts.
+This creates a draft in `content/blog/<current year>/` and opens it in VS Code using the `code` CLI. Run `just dev` to preview drafts and future posts.
 
 ## Writing a note
 
