@@ -62,7 +62,7 @@ Honorable mentions to **Skyscraper Live**, **The Rehearsal S2**, **All Pete Holm
 9. **Juniper by Joy Crookes** — I discovered this late, but really enjoyed it.
 10. **Civilization** — It was fun to go back and play VI, scenarios from V, and a Civilization look-alike called Old World.
 
-Honorable mentions to **MacroFactor**, **First of October**, **Acquired**, **Rational Reminder**, **bike fitting session**, **Buttersafe web comic**, **A Softer World web comic**, **Amazing Super Powers web comic**, **Acoustic Worship Sessions by Clark Beckham**, and **Gabe Gibbs: Pick a Lane**.
+Honorable mentions to **MacroFactor**, **First of October**, **Acquired**, **Rational Reminder**, **bike fitting session**, **Buttersafe web comic**, **A Softer World web comic**, **Amazing Super Powers web comic**, **Acoustic Worship Sessions by Clark Beckham**, **Misenware**, and **Gabe Gibbs: Pick a Lane**.
 
 [^styles]: I learned from Spotify that some of my favorite styles are bedroom pop, retro soul, indie folk, and jazz pop. Checks out.
 
