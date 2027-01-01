@@ -25,7 +25,7 @@
     {{ end }}
     {{ range $pages }}
     <item>
-      <title>{{ .Title | default (.Plain | truncate 72) }}</title>
+      <title>{{ .Title | default .Params.sourceTitle | default (.Plain | truncate 72) }}</title>
       <link>{{ .Permalink }}</link>
       <pubDate>{{ .Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</pubDate>
       {{ with .Site.Params.Author.email }}<author>{{.}}{{ with $.Site.Params.Author.name }} ({{.}}){{end}}</author>{{end}}

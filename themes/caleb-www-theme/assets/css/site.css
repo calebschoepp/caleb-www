@@ -169,6 +169,12 @@ main .note .note-permalink {
   @apply text-2xl font-bold leading-snug mt-2;
 }
 
+.note .note-source {
+  @apply mt-2 text-lg font-medium;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
 .note p {
   @apply my-2;
 }

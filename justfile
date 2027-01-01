@@ -33,7 +33,7 @@ _note kind url="":
     #!/usr/bin/env bash
     set -eu
     export HUGO_NOTE_SOURCE={{quote(url)}}
-    export HUGO_NOTE_TITLE=""
+    export HUGO_NOTE_SOURCE_TITLE=""
     if [[ {{quote(kind)}} == link ]]; then
         if [[ ! $HUGO_NOTE_SOURCE =~ ^https?://[^/?#[:space:]]+[^[:space:]]*$ ]]; then
             echo "Provide an HTTP or HTTPS URL." >&2
@@ -45,9 +45,9 @@ _note kind url="":
             printf '<?xml encoding="UTF-8"?>%s' "$html" | \
                 xmllint --html --nonet --recover --xpath "normalize-space($1)" - 2>/dev/null
         }
-        HUGO_NOTE_TITLE=$(page_text '//meta[@property="og:title" or @name="og:title"]/@content') || true
-        if [[ -z $HUGO_NOTE_TITLE ]]; then
-            HUGO_NOTE_TITLE=$(page_text '//head/title') || true
+        HUGO_NOTE_SOURCE_TITLE=$(page_text '//meta[@property="og:title" or @name="og:title"]/@content') || true
+        if [[ -z $HUGO_NOTE_SOURCE_TITLE ]]; then
+            HUGO_NOTE_SOURCE_TITLE=$(page_text '//head/title') || true
         fi
     fi
     next=1
